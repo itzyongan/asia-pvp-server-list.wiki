@@ -1,0 +1,29 @@
+### Duels (Premium)
+- ⭐ as.catpvp.xyz
+- ⭐ as.minemen.club
+- mcpvp.club
+
+### Duels (Cracked)
+- as.acentramc.com
+- gamertee.net
+- mazerclub.net
+- play.haidernetwork.fun
+- staticpvp.fun
+
+### FFA (Premium)
+- ⭐ as.stray.gg
+
+### FFA (Cracked)
+- mazerclub.net
+- fusion-network.xyz
+- gamertee.net
+- mc.vncraft.asia
+- minesive.com
+- play.haidernetwork.fun
+- staticpvp.fun
+- swiftsmp.net
+- as.acentramc.com
+
+## Support
+If you have any questions or issues, you can contact me via Discord.
+https://discord.gg/TTAgYjXmkh
